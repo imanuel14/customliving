@@ -4,6 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
+<<<<<<< HEAD
     "content-hash": "85f05c49a57d7093fdd4ba53575ab5c4",
     "packages": [
         {
@@ -222,6 +223,11 @@
             "time": "2026-11-09T12:00:40+00:00"
         },
         {
+=======
+    "content-hash": "cda2add6397422fb1a2eb5b9207f1575",
+    "packages": [
+        {
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "brick/math",
             "version": "1.0.0",
             "source": {
@@ -356,6 +362,7 @@
             "time": "2026-09-06T14:11:38+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "chillerlan/php-qrcode",
             "version": "5.0.5",
             "source": {
@@ -768,6 +775,8 @@
             "time": "2026-09-18T07:38:01+00:00"
         },
         {
+=======
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "dflydev/dot-access-data",
             "version": "v3.0.3",
             "source": {
@@ -1139,6 +1148,7 @@
             "time": "2026-11-22T16:52:20+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "filament/actions",
             "version": "v5.12.7",
             "source": {
@@ -1633,6 +1643,8 @@
             "time": "2026-12-18T12:04:06+00:00"
         },
         {
+=======
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "fruitcake/php-cors",
             "version": "v1.4.0",
             "source": {
@@ -2184,6 +2196,7 @@
             "time": "2026-08-24T17:13:02+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "kirschbaum-development/eloquent-power-joins",
             "version": "4.3.7",
             "source": {
@@ -2247,6 +2260,8 @@
             "time": "2026-12-17T19:44:18+00:00"
         },
         {
+=======
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "laravel/framework",
             "version": "v13.48.0",
             "source": {
@@ -2852,6 +2867,7 @@
             "time": "2022-12-11T20:36:23+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "league/csv",
             "version": "9.31.1",
             "source": {
@@ -2947,6 +2963,8 @@
             "time": "2026-12-09T11:45:52+00:00"
         },
         {
+=======
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "league/flysystem",
             "version": "3.36.0",
             "source": {
@@ -3234,6 +3252,7 @@
             "time": "2026-11-28T14:19:41+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "league/uri-components",
             "version": "7.10.1",
             "source": {
@@ -3319,6 +3338,8 @@
             "time": "2026-11-28T14:19:41+00:00"
         },
         {
+=======
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "league/uri-interfaces",
             "version": "7.10.1",
             "source": {
@@ -3403,6 +3424,7 @@
             "time": "2026-11-28T14:18:10+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "livewire/livewire",
             "version": "v4.4.13",
             "source": {
@@ -3547,6 +3569,8 @@
             "time": "2026-12-08T21:56:46+00:00"
         },
         {
+=======
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "monolog/monolog",
             "version": "3.14.0",
             "source": {
@@ -3754,6 +3778,7 @@
             "time": "2026-12-17T21:43:21+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "nette/php-generator",
             "version": "v4.2.5",
             "source": {
@@ -3825,6 +3850,8 @@
             "time": "2026-12-16T17:34:06+00:00"
         },
         {
+=======
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "nette/schema",
             "version": "v1.4.0",
             "source": {
@@ -4127,6 +4154,7 @@
             "time": "2026-11-07T03:57:16+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "openspout/openspout",
             "version": "v4.33.0",
             "source": {
@@ -4289,6 +4317,8 @@
             "time": "2026-11-18T13:55:22+00:00"
         },
         {
+=======
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "phpoption/phpoption",
             "version": "1.10.0",
             "source": {
@@ -4364,6 +4394,7 @@
             "time": "2026-08-24T00:54:40+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "pragmarx/google2fa",
             "version": "v9.1.0",
             "source": {
@@ -4496,6 +4527,8 @@
             "time": "2026-05-08T19:24:44+00:00"
         },
         {
+=======
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "psr/clock",
             "version": "1.0.0",
             "source": {
@@ -5140,6 +5173,7 @@
             "time": "2026-11-14T23:23:20+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "ryangjchandler/blade-capture-directive",
             "version": "v1.1.1",
             "source": {
@@ -5489,6 +5523,8 @@
             "time": "2026-04-27T14:27:52+00:00"
         },
         {
+=======
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "symfony/clock",
             "version": "v7.4.21",
             "source": {
@@ -6120,6 +6156,7 @@
             "time": "2026-12-11T14:29:01+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "symfony/html-sanitizer",
             "version": "v7.4.27",
             "source": {
@@ -6194,6 +6231,8 @@
             "time": "2026-12-15T18:49:26+00:00"
         },
         {
+=======
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "symfony/http-foundation",
             "version": "v7.4.27",
             "source": {
@@ -8373,6 +8412,7 @@
             "time": "2025-12-02T11:56:42+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "ueberdosis/tiptap-php",
             "version": "2.2.1",
             "source": {
@@ -8442,6 +8482,8 @@
             "time": "2026-10-19T10:48:00+00:00"
         },
         {
+=======
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "vlucas/phpdotenv",
             "version": "v5.8.1",
             "source": {

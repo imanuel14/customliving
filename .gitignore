@@ -34,3 +34,8 @@ Thumbs.db
 /aset-mentah/
 *.psd
 *.heic
+
+# Aset Filament (dibuat ulang otomatis oleh composer install)
+/public/js/filament
+/public/css/filament
+/public/fonts/filament

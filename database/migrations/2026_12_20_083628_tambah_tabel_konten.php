@@ -42,7 +42,7 @@ return new class extends Migration
             $t->string('gambar', 255)->change();
         });
 
-        // Gambar berita lama (mis. "villa.webp") dipindah ke format path baru
+        // Gambar berita lama tanpa folder (mis. "villa.webp") dipindah ke format path baru
         DB::table('berita')
             ->where('gambar', 'not like', '%/%')
             ->update(['gambar' => DB::raw("CONCAT('images/berita/', gambar)")]);

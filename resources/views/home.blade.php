@@ -1,0 +1,13 @@
+@extends('layouts.app')
+@section('content')
+  @include('partials.announcement')
+  @include('partials.header')
+  <main>
+    @include('partials.hero')
+    @include('partials.about')
+    @include('partials.catalog')
+    @include('partials.news')
+    @include('partials.cta')
+  </main>
+  @include('partials.footer')
+@endsection

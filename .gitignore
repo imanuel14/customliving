@@ -26,3 +26,19 @@ Homestead.json
 Homestead.yaml
 Thumbs.db
 /tools/cl-webp/target/
+<<<<<<< HEAD
+# Foto dan aset klien: JANGAN masuk repo (repo publik)
+/public/images/*
+!/public/images/placeholder/
+!/public/images/logo.*
+/foto-klien/
+/aset-mentah/
+*.psd
+*.heic
+
+# Aset Filament (dibuat ulang otomatis oleh composer install)
+/public/js/filament
+/public/css/filament
+/public/fonts/filament
+=======
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4

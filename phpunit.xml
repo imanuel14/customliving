@@ -23,8 +23,13 @@
         <env name="BCRYPT_ROUNDS" value="4"/>
         <env name="BROADCAST_CONNECTION" value="null"/>
         <env name="CACHE_STORE" value="array"/>
+<<<<<<< HEAD
         <env name="DB_CONNECTION" value="mysql"/>
         <env name="DB_DATABASE" value="customliving_test"/>
+=======
+        <env name="DB_CONNECTION" value="sqlite"/>
+        <env name="DB_DATABASE" value=":memory:"/>
+>>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
         <env name="DB_URL" value=""/>
         <env name="MAIL_MAILER" value="array"/>
         <env name="QUEUE_CONNECTION" value="sync"/>

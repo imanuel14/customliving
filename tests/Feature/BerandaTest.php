@@ -2,7 +2,7 @@
 
 namespace Tests\Feature;
 
-use Database\Seeders\CustomLivingSeeder;
+use Database\Seeders\DatabaseSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
@@ -10,20 +10,26 @@ class BerandaTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function test_beranda_menampilkan_katalog(): void
+    protected function setUp(): void
     {
-        $this->seed(CustomLivingSeeder::class);
-
-        $this->get('/')->assertOk()->assertSee('Kayana 3-Seater Teak Sofa');
+        parent::setUp();
+        $this->seed(DatabaseSeeder::class);
     }
 
-    public function test_filter_kategori(): void
+    public function test_beranda_mengirim_data_sesuai_kontrak(): void
     {
-        $this->seed(CustomLivingSeeder::class);
-
-        $this->get('/?kategori=dining-room')
+        $this->get('/')
             ->assertOk()
-            ->assertSee('Senja Solid Teak Dining Set')
-            ->assertDontSee('Kayana 3-Seater Teak Sofa');
+            ->assertViewHasAll(['kategori', 'aktif', 'produk', 'berita', 'slides', 'poin']);
+    }
+
+    public function test_filter_kategori_menyaring_produk(): void
+    {
+        $respon = $this->get('/?kategori=dining-room')->assertOk();
+
+        $this->assertSame(
+            ['Senja Solid Teak Dining Set'],
+            $respon->viewData('produk')->pluck('nama')->all()
+        );
     }
 }

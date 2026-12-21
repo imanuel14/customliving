@@ -4,11 +4,23 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Support\Facades\Storage;
 
 class Produk extends Model
 {
     protected $table = 'produk_furniture';
     protected $fillable = ['id', 'id_kategori', 'nama', 'bahan', 'dimensi', 'harga', 'status', 'gambar'];
+
+    protected static function booted(): void
+    {
+        // Hapus file unggahan dari storage saat produk dihapus.
+        // Gambar statis di public/images/ (placeholder) tidak pernah disentuh.
+        static::deleting(function (Produk $produk) {
+            if ($produk->gambar && ! str_starts_with($produk->gambar, 'images/')) {
+                Storage::disk('public')->delete($produk->gambar);
+            }
+        });
+    }
 
     public function kategori(): BelongsTo
     {

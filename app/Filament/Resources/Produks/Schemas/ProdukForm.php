@@ -47,6 +47,15 @@ class ProdukForm
                         ->maxLength(80)
                         ->placeholder('210 × 85 × 78 cm'),
 
+                    Select::make('material')
+                        ->label('Material')
+                        ->relationship('material', 'nama')
+                        ->multiple()
+                        ->preload()
+                        ->searchable()
+                        ->helperText('Pilih satu atau lebih. Produk tetap tampil di Collection dan juga dikelompokkan di halaman Material.')
+                        ->columnSpanFull(),
+
                     TextInput::make('harga')
                         ->label('Harga (opsional)')
                         ->numeric()

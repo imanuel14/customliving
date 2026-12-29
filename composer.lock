@@ -4,8 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-<<<<<<< HEAD
-    "content-hash": "85f05c49a57d7093fdd4ba53575ab5c4",
+    "content-hash": "7154e73399e01807be677563317f6fa2",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -223,11 +222,6 @@
             "time": "2026-11-09T12:00:40+00:00"
         },
         {
-=======
-    "content-hash": "cda2add6397422fb1a2eb5b9207f1575",
-    "packages": [
-        {
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "brick/math",
             "version": "1.0.0",
             "source": {
@@ -362,7 +356,6 @@
             "time": "2026-09-06T14:11:38+00:00"
         },
         {
-<<<<<<< HEAD
             "name": "chillerlan/php-qrcode",
             "version": "5.0.5",
             "source": {
@@ -775,8 +768,6 @@
             "time": "2026-09-18T07:38:01+00:00"
         },
         {
-=======
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "dflydev/dot-access-data",
             "version": "v3.0.3",
             "source": {
@@ -1148,7 +1139,6 @@
             "time": "2026-11-22T16:52:20+00:00"
         },
         {
-<<<<<<< HEAD
             "name": "filament/actions",
             "version": "v5.12.7",
             "source": {
@@ -1643,8 +1633,6 @@
             "time": "2026-12-18T12:04:06+00:00"
         },
         {
-=======
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "fruitcake/php-cors",
             "version": "v1.4.0",
             "source": {
@@ -2196,7 +2184,6 @@
             "time": "2026-08-24T17:13:02+00:00"
         },
         {
-<<<<<<< HEAD
             "name": "kirschbaum-development/eloquent-power-joins",
             "version": "4.3.7",
             "source": {
@@ -2260,8 +2247,6 @@
             "time": "2026-12-17T19:44:18+00:00"
         },
         {
-=======
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "laravel/framework",
             "version": "v13.48.0",
             "source": {
@@ -2867,7 +2852,6 @@
             "time": "2022-12-11T20:36:23+00:00"
         },
         {
-<<<<<<< HEAD
             "name": "league/csv",
             "version": "9.31.1",
             "source": {
@@ -2963,8 +2947,6 @@
             "time": "2026-12-09T11:45:52+00:00"
         },
         {
-=======
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "league/flysystem",
             "version": "3.36.0",
             "source": {
@@ -3252,7 +3234,6 @@
             "time": "2026-11-28T14:19:41+00:00"
         },
         {
-<<<<<<< HEAD
             "name": "league/uri-components",
             "version": "7.10.1",
             "source": {
@@ -3338,8 +3319,6 @@
             "time": "2026-11-28T14:19:41+00:00"
         },
         {
-=======
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "league/uri-interfaces",
             "version": "7.10.1",
             "source": {
@@ -3424,7 +3403,6 @@
             "time": "2026-11-28T14:18:10+00:00"
         },
         {
-<<<<<<< HEAD
             "name": "livewire/livewire",
             "version": "v4.4.13",
             "source": {
@@ -3569,8 +3547,6 @@
             "time": "2026-12-08T21:56:46+00:00"
         },
         {
-=======
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "monolog/monolog",
             "version": "3.14.0",
             "source": {
@@ -3778,7 +3754,6 @@
             "time": "2026-12-17T21:43:21+00:00"
         },
         {
-<<<<<<< HEAD
             "name": "nette/php-generator",
             "version": "v4.2.5",
             "source": {
@@ -3850,8 +3825,6 @@
             "time": "2026-12-16T17:34:06+00:00"
         },
         {
-=======
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "nette/schema",
             "version": "v1.4.0",
             "source": {
@@ -4154,7 +4127,6 @@
             "time": "2026-11-07T03:57:16+00:00"
         },
         {
-<<<<<<< HEAD
             "name": "openspout/openspout",
             "version": "v4.33.0",
             "source": {
@@ -4317,8 +4289,6 @@
             "time": "2026-11-18T13:55:22+00:00"
         },
         {
-=======
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "phpoption/phpoption",
             "version": "1.10.0",
             "source": {
@@ -4394,7 +4364,6 @@
             "time": "2026-08-24T00:54:40+00:00"
         },
         {
-<<<<<<< HEAD
             "name": "pragmarx/google2fa",
             "version": "v9.1.0",
             "source": {
@@ -4527,8 +4496,6 @@
             "time": "2026-05-08T19:24:44+00:00"
         },
         {
-=======
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "psr/clock",
             "version": "1.0.0",
             "source": {
@@ -5173,7 +5140,6 @@
             "time": "2026-11-14T23:23:20+00:00"
         },
         {
-<<<<<<< HEAD
             "name": "ryangjchandler/blade-capture-directive",
             "version": "v1.1.1",
             "source": {
@@ -5523,8 +5489,6 @@
             "time": "2026-04-27T14:27:52+00:00"
         },
         {
-=======
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "symfony/clock",
             "version": "v7.4.21",
             "source": {
@@ -6156,7 +6120,6 @@
             "time": "2026-12-11T14:29:01+00:00"
         },
         {
-<<<<<<< HEAD
             "name": "symfony/html-sanitizer",
             "version": "v7.4.27",
             "source": {
@@ -6231,8 +6194,6 @@
             "time": "2026-12-15T18:49:26+00:00"
         },
         {
-=======
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "symfony/http-foundation",
             "version": "v7.4.27",
             "source": {
@@ -8412,7 +8373,6 @@
             "time": "2025-12-02T11:56:42+00:00"
         },
         {
-<<<<<<< HEAD
             "name": "ueberdosis/tiptap-php",
             "version": "2.2.1",
             "source": {
@@ -8482,8 +8442,6 @@
             "time": "2026-10-19T10:48:00+00:00"
         },
         {
-=======
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
             "name": "vlucas/phpdotenv",
             "version": "v5.8.1",
             "source": {
@@ -8643,6 +8601,83 @@
         }
     ],
     "packages-dev": [
+        {
+            "name": "composer/semver",
+            "version": "3.6.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/composer/semver.git",
+                "reference": "b3f93f75858c53e9f064d1eacc6a8a00949ea643"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/composer/semver/zipball/b3f93f75858c53e9f064d1eacc6a8a00949ea643",
+                "reference": "b3f93f75858c53e9f064d1eacc6a8a00949ea643",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^5.3.2 || ^7.0 || ^8.0"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^1.11",
+                "symfony/phpunit-bridge": "^3 || ^7"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "3.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Composer\\Semver\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Nils Adermann",
+                    "email": "naderman@naderman.de",
+                    "homepage": "http://www.naderman.de"
+                },
+                {
+                    "name": "Jordi Boggiano",
+                    "email": "j.boggiano@seld.be",
+                    "homepage": "http://seld.be"
+                },
+                {
+                    "name": "Rob Bast",
+                    "email": "rob.bast@gmail.com",
+                    "homepage": "http://robbast.nl"
+                }
+            ],
+            "description": "Version comparison library that offers utilities, version constraint parsing and validation.",
+            "keywords": [
+                "semantic",
+                "semver",
+                "validation",
+                "versioning"
+            ],
+            "support": {
+                "irc": "ircs://irc.libera.chat:6697/composer",
+                "issues": "https://github.com/composer/semver/issues",
+                "source": "https://github.com/composer/semver/tree/3.6.2"
+            },
+            "funding": [
+                {
+                    "url": "https://packagist.com",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/composer",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-15T21:34:37+00:00"
+        },
         {
             "name": "fakerphp/faker",
             "version": "v1.24.1",
@@ -8895,6 +8930,151 @@
             "time": "2026-10-20T16:40:29+00:00"
         },
         {
+            "name": "laravel/boost",
+            "version": "v2.11.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel/boost.git",
+                "reference": "df11f33496bb31fb6b452eb78550941c9208a3fc"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel/boost/zipball/df11f33496bb31fb6b452eb78550941c9208a3fc",
+                "reference": "df11f33496bb31fb6b452eb78550941c9208a3fc",
+                "shasum": ""
+            },
+            "require": {
+                "guzzlehttp/guzzle": "^7.15.2|^8.0.1",
+                "illuminate/console": "^12.41.1|^13.0",
+                "illuminate/contracts": "^12.41.1|^13.0",
+                "illuminate/routing": "^12.41.1|^13.0",
+                "illuminate/support": "^12.41.1|^13.0",
+                "laravel/mcp": "^0.7.1|^0.8.0|^0.9.0|^1.0",
+                "laravel/prompts": "^0.3.10",
+                "laravel/roster": "^1.1",
+                "orchestra/sidekick": "^1.2.15",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "jasonmccreary/double": "^1.0",
+                "laravel/pint": "^1.27.0",
+                "mockery/mockery": "^1.6.12",
+                "orchestra/testbench": "^10.6|^11.0",
+                "pestphp/pest": "^3.8.4|^4.1.5|^5.3.3",
+                "phpstan/phpstan": "^2.1.27",
+                "rector/rector": "^2.1"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Laravel\\Boost\\BoostServiceProvider"
+                    ]
+                },
+                "branch-alias": {
+                    "dev-master": "1.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Laravel\\Boost\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Laravel Boost accelerates AI-assisted development by providing the essential context and structure that AI needs to generate high-quality, Laravel-specific code.",
+            "homepage": "https://github.com/laravel/boost",
+            "keywords": [
+                "ai",
+                "dev",
+                "laravel"
+            ],
+            "support": {
+                "issues": "https://github.com/laravel/boost/issues",
+                "source": "https://github.com/laravel/boost"
+            },
+            "time": "2026-12-18T07:46:33+00:00"
+        },
+        {
+            "name": "laravel/mcp",
+            "version": "v1.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel/mcp.git",
+                "reference": "27ef953f1e6b23e347964e573e1a03f6bd04f4e5"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel/mcp/zipball/27ef953f1e6b23e347964e573e1a03f6bd04f4e5",
+                "reference": "27ef953f1e6b23e347964e573e1a03f6bd04f4e5",
+                "shasum": ""
+            },
+            "require": {
+                "ext-json": "*",
+                "ext-mbstring": "*",
+                "illuminate/console": "^12.41.1|^13.0",
+                "illuminate/container": "^12.41.1|^13.0",
+                "illuminate/contracts": "^12.41.1|^13.0",
+                "illuminate/http": "^12.41.1|^13.0",
+                "illuminate/json-schema": "^12.41.1|^13.0",
+                "illuminate/routing": "^12.41.1|^13.0",
+                "illuminate/support": "^12.41.1|^13.0",
+                "illuminate/validation": "^12.41.1|^13.0",
+                "php": "^8.2",
+                "symfony/mime": "^7.4|^8.0",
+                "symfony/process": "^7.4.5|^8.0.5",
+                "symfony/yaml": "^7.4|^8.0"
+            },
+            "require-dev": {
+                "jasonmccreary/double": "^1.0",
+                "laravel/pint": "^1.20,!=1.32.2",
+                "orchestra/testbench": "^10.8|^11.0",
+                "pestphp/pest": "^3.8.5|^4.3.2",
+                "phpstan/phpstan": "^2.1.27",
+                "rector/rector": "^2.2.4"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "aliases": {
+                        "Mcp": "Laravel\\Mcp\\Facades\\Mcp"
+                    },
+                    "providers": [
+                        "Laravel\\Mcp\\Server\\McpServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Laravel\\Mcp\\": "src/",
+                    "Laravel\\Mcp\\Server\\": "src/Server/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Taylor Otwell",
+                    "email": "taylor@laravel.com"
+                }
+            ],
+            "description": "Rapidly build MCP servers for your Laravel applications.",
+            "homepage": "https://github.com/laravel/mcp",
+            "keywords": [
+                "laravel",
+                "mcp"
+            ],
+            "support": {
+                "issues": "https://github.com/laravel/mcp/issues",
+                "source": "https://github.com/laravel/mcp"
+            },
+            "time": "2026-12-10T16:54:13+00:00"
+        },
+        {
             "name": "laravel/pail",
             "version": "v1.3.0",
             "source": {
@@ -9130,6 +9310,68 @@
             "time": "2026-12-15T22:50:58+00:00"
         },
         {
+            "name": "laravel/roster",
+            "version": "v1.1.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel/roster.git",
+                "reference": "d95d098cf99f1207d8c1243c350106609deff894"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel/roster/zipball/d95d098cf99f1207d8c1243c350106609deff894",
+                "reference": "d95d098cf99f1207d8c1243c350106609deff894",
+                "shasum": ""
+            },
+            "require": {
+                "composer/semver": "^3.0",
+                "illuminate/console": "^12.0|^13.0",
+                "illuminate/contracts": "^12.0|^13.0",
+                "illuminate/support": "^12.0|^13.0",
+                "php": "^8.2",
+                "symfony/yaml": "^7.2|^8.0"
+            },
+            "require-dev": {
+                "laravel/pint": "^1.29",
+                "mockery/mockery": "^1.6",
+                "orchestra/testbench": "^10.0|^11.0",
+                "pestphp/pest": "^3.0|^4.1",
+                "phpstan/phpstan": "^2.0",
+                "rector/rector": "^2.0"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Laravel\\Roster\\RosterServiceProvider"
+                    ]
+                },
+                "branch-alias": {
+                    "dev-master": "1.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Laravel\\Roster\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Detect packages & approaches in use within a Laravel project",
+            "homepage": "https://github.com/laravel/roster",
+            "keywords": [
+                "dev",
+                "laravel"
+            ],
+            "support": {
+                "issues": "https://github.com/laravel/roster/issues",
+                "source": "https://github.com/laravel/roster"
+            },
+            "time": "2026-12-16T09:52:45+00:00"
+        },
+        {
             "name": "mockery/mockery",
             "version": "1.6.15",
             "source": {
@@ -9306,6 +9548,65 @@
                 }
             ],
             "time": "2026-11-10T17:06:52+00:00"
+        },
+        {
+            "name": "orchestra/sidekick",
+            "version": "v1.2.24",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/orchestral/sidekick.git",
+                "reference": "0966b41575bb37dcf56ef2e41a83d9c73d7461a7"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/orchestral/sidekick/zipball/0966b41575bb37dcf56ef2e41a83d9c73d7461a7",
+                "reference": "0966b41575bb37dcf56ef2e41a83d9c73d7461a7",
+                "shasum": ""
+            },
+            "require": {
+                "composer-runtime-api": "^2.2",
+                "composer/semver": "^3.0",
+                "php": "^8.1",
+                "symfony/polyfill-php83": "^1.32"
+            },
+            "require-dev": {
+                "fakerphp/faker": "^1.21",
+                "laravel/framework": "^10.48.29|^11.44.7|^12.1.1|^13.0",
+                "laravel/pint": "^1.4",
+                "mockery/mockery": "^1.5.1",
+                "orchestra/testbench-core": "^8.37.0|^9.14.0|^10.2.0|^11.0",
+                "phpstan/phpstan": "2.2.14",
+                "phpunit/phpunit": "^10.0|^11.0|^12.0|^13.0",
+                "symfony/process": "^6.0|^7.0|^8.0"
+            },
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "src/Eloquent/functions.php",
+                    "src/Filesystem/functions.php",
+                    "src/Http/functions.php",
+                    "src/functions.php"
+                ],
+                "psr-4": {
+                    "Orchestra\\Sidekick\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Mior Muhammad Zaki",
+                    "email": "crynobone@gmail.com"
+                }
+            ],
+            "description": "Packages Toolkit Utilities and Helpers for Laravel",
+            "support": {
+                "issues": "https://github.com/orchestral/sidekick/issues",
+                "source": "https://github.com/orchestral/sidekick/tree/v1.2.24"
+            },
+            "time": "2026-12-17T07:13:39+00:00"
         },
         {
             "name": "phar-io/manifest",
@@ -10855,6 +11156,82 @@
                 }
             ],
             "time": "2024-10-20T05:08:20+00:00"
+        },
+        {
+            "name": "symfony/yaml",
+            "version": "v7.4.27",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/yaml.git",
+                "reference": "bba25f9fe739f3e6977d7a26f222a8afd7b8af4b"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/yaml/zipball/bba25f9fe739f3e6977d7a26f222a8afd7b8af4b",
+                "reference": "bba25f9fe739f3e6977d7a26f222a8afd7b8af4b",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.2",
+                "symfony/deprecation-contracts": "^2.5|^3",
+                "symfony/polyfill-ctype": "^1.8"
+            },
+            "conflict": {
+                "symfony/console": "<6.4"
+            },
+            "require-dev": {
+                "symfony/console": "^6.4|^7.0|^8.0"
+            },
+            "bin": [
+                "Resources/bin/yaml-lint"
+            ],
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\Yaml\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Fabien Potencier",
+                    "email": "fabien@symfony.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Loads and dumps YAML files",
+            "homepage": "https://symfony.com",
+            "support": {
+                "source": "https://github.com/symfony/yaml/tree/v7.4.27"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-12-16T07:48:08+00:00"
         },
         {
             "name": "theseer/tokenizer",

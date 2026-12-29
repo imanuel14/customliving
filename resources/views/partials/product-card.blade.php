@@ -1,4 +1,4 @@
-<a class="card" href="{{ $p->wa_link }}" target="_blank" rel="noopener">
+<a class="card" href="{{ route('products.show', $p) }}">
   <div class="card__img">
     <span class="badge badge--{{ $p->status }}">{{ $p->status_label }}</span>
     <img src="{{ $p->gambar_url }}" alt="{{ $p->nama }}" loading="lazy" width="800" height="600">

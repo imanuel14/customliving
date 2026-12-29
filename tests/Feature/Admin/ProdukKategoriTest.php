@@ -91,14 +91,19 @@ class ProdukKategoriTest extends TestCase
     }
 
     public function test_hapus_produk_membersihkan_foto_unggahan(): void
-    {
-        Storage::fake('public');
-        Storage::disk('public')->put('produk/tes.jpg', 'isi');
+{
+    Storage::fake('public');
+    Storage::disk('public')->put('produk/tes.jpg', 'isi');
 
-        $produk = Produk::find(101);
-        $produk->update(['gambar' => 'produk/tes.jpg']);
-        $produk->delete();
+    $produk = Produk::find(101);
+    $produk->update(['gambar' => 'produk/tes.jpg']);
 
-        Storage::disk('public')->assertMissing('produk/tes.jpg');
-    }
+    // Gagal di sini = kolom "gambar" tidak ada di $fillable (penyebab A)
+    $this->assertSame('produk/tes.jpg', $produk->fresh()->gambar);
+
+    $produk->delete();
+
+    // Gagal di sini = hook penghapus file di Produk::booted() tidak ada (penyebab B)
+    Storage::disk('public')->assertMissing('produk/tes.jpg');
+}
 }

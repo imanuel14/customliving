@@ -21,6 +21,7 @@ class ProduksTable
                 TextColumn::make('id')->label('ID')->sortable()->searchable(),
                 TextColumn::make('nama')->label('Nama')->searchable()->sortable(),
                 TextColumn::make('kategori.nama')->label('Kategori')->sortable(),
+                TextColumn::make('material.nama')->label('Material')->badge(),
                 TextColumn::make('status')
                     ->label('Status')
                     ->badge()
@@ -29,12 +30,15 @@ class ProduksTable
                 TextColumn::make('dimensi')->label('Dimensi'),
                 TextColumn::make('harga')
                     ->label('Harga')
-                    ->formatStateUsing(fn ($state) => $state ? 'Rp ' . number_format((float) $state, 0, ',', '.') : '—'),
+                    ->formatStateUsing(fn ($state) => $state ? 'Rp '.number_format((float) $state, 0, ',', '.') : '—'),
             ])
             ->filters([
                 SelectFilter::make('id_kategori')
                     ->label('Kategori')
                     ->relationship('kategori', 'nama'),
+                SelectFilter::make('material')
+                    ->label('Material')
+                    ->relationship('material', 'nama'),
                 SelectFilter::make('status')
                     ->label('Status')
                     ->options(['ready' => 'Ready Stock', 'preorder' => 'Pre-Order']),

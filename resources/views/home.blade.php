@@ -6,6 +6,7 @@
     @include('partials.hero')
     @include('partials.about')
     @include('partials.catalog')
+    @include('partials.product-ticker')
     @include('partials.news')
     @include('partials.cta')
   </main>

@@ -1,0 +1,9 @@
+@extends('layouts.app')
+@section('content')
+  @include('partials.announcement')
+  @include('partials.header')
+  <main>
+    @include('partials.catalog')
+  </main>
+  @include('partials.footer')
+@endsection

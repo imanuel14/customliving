@@ -3,16 +3,26 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
-<<<<<<< HEAD
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
-=======
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
+use Illuminate\Database\Eloquent\Relations\BelongsToMany;
+use Illuminate\Support\Facades\Storage;
 
 class Produk extends Model
 {
     protected $table = 'produk_furniture';
-<<<<<<< HEAD
+
     protected $fillable = ['id', 'id_kategori', 'nama', 'bahan', 'dimensi', 'harga', 'status', 'gambar'];
+
+    protected static function booted(): void
+    {
+        // Hapus file unggahan dari storage saat produk dihapus.
+        // Gambar statis di public/images/ (placeholder) tidak pernah disentuh.
+        static::deleting(function (Produk $produk) {
+            if ($produk->gambar && ! str_starts_with($produk->gambar, 'images/')) {
+                Storage::disk('public')->delete($produk->gambar);
+            }
+        });
+    }
 
     public function kategori(): BelongsTo
     {
@@ -24,21 +34,10 @@ class Produk extends Model
         return gambar_url($this->gambar, 'images/placeholder/produk.svg');
     }
 
-=======
-    protected $fillable = ['id', 'id_kategori', 'nama', 'bahan', 'dimensi', 'harga', 'status'];
-
-    public function kategori() { return $this->belongsTo(Kategori::class, 'id_kategori'); }
-
-    public function getGambarUrlAttribute(): string
-    {
-        return asset("images/produk/{$this->id}.webp");
-    }
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4
     public function getStatusLabelAttribute(): string
     {
         return $this->status === 'ready' ? 'Ready Stock' : 'Pre-Order';
     }
-<<<<<<< HEAD
 
     public function getWaLinkAttribute(): string
     {
@@ -46,12 +45,10 @@ class Produk extends Model
 
         return wa_link($pesan);
     }
-}
-=======
-    public function getWaLinkAttribute(): string
+
+    public function material(): BelongsToMany
     {
-        $pesan = "Halo Custom Living, saya tertarik dengan {$this->nama} (ID #{$this->id}).";
-        return 'https://wa.me/' . config('customliving.whatsapp') . '?text=' . rawurlencode($pesan);
+        return $this->belongsToMany(Material::class, 'produk_material', 'id_produk', 'id_material')
+            ->orderBy('material.urutan');
     }
 }
->>>>>>> 88b3e7734639031110daa4aad16d67c2118d59a4

@@ -41,6 +41,28 @@ return [
             ['angka' => '100%', 'label' => 'Perhutani Teak'],
             ['angka' => '5 Years', 'label' => 'Wood Warranty'],
         ],
+        'about_cards' => [
+            [
+                'title' => 'Furniture',
+                'description' => 'Tables, seating, cabinetry, and architectural joinery tailored to proportion.',
+                'image' => null,
+            ],
+            [
+                'title' => 'Lighting',
+                'description' => 'Floor, table, and pendant luminaires in patinated brass, stone, and glass.',
+                'image' => null,
+            ],
+            [
+                'title' => 'Artwork',
+                'description' => 'Sculptures and tactile wall reliefs created for gallery-grade interiors.',
+                'image' => null,
+            ],
+            [
+                'title' => 'Decoration',
+                'description' => 'Decorative vessels, objects, and architectural signage with quiet character.',
+                'image' => null,
+            ],
+        ],
 
         // Katalog dan News
         'catalog_eyebrow' => 'Live Inventory Catalog',

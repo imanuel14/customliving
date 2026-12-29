@@ -19,9 +19,29 @@ class AdminSessionTest extends TestCase
     {
         $this->actingAs(User::factory()->create());
 
-        $this->get('/admin/users')
+        $response = $this->get('/admin/users')
             ->assertOk()
             ->assertSee('Keluar dari dashboard');
+
+        $this->assertSame(
+            1,
+            substr_count($response->getContent(), 'action="'.route('filament.admin.auth.logout').'"'),
+        );
+    }
+
+    public function test_dashboard_does_not_render_a_second_logout_button(): void
+    {
+        $this->actingAs(User::factory()->create());
+
+        $response = $this->get('/admin')
+            ->assertOk()
+            ->assertSee('Keluar dari dashboard')
+            ->assertDontSee('fi-account-widget-logout-form');
+
+        $this->assertSame(
+            1,
+            substr_count($response->getContent(), 'action="'.route('filament.admin.auth.logout').'"'),
+        );
     }
 
     public function test_successful_admin_login_shows_notification(): void
@@ -47,13 +67,14 @@ class AdminSessionTest extends TestCase
         $this->assertInstanceOf(AdminLogoutResponse::class, app(LogoutResponseContract::class));
 
         $this->post(route('filament.admin.auth.logout'))
-            ->assertRedirect(route('filament.admin.auth.login'));
+            ->assertRedirect(route('home'))
+            ->assertSessionHas('admin_logout_success', 'Berhasil keluar dari dashboard.');
 
         $this->assertGuest();
 
-        $this->withHeaders(['Sec-Fetch-Dest' => 'document'])
-            ->get(route('filament.admin.auth.login'))
+        $this->get(route('home'))
             ->assertOk()
-            ->assertSee('Berhasil keluar dari dashboard');
+            ->assertSee('Berhasil keluar dari dashboard.')
+            ->assertSee('data-toast', false);
     }
 }

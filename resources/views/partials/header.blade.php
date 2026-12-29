@@ -28,6 +28,5 @@
       <a href="{{ route('home') }}#contact">Contact Us</a>
     </nav>
 
-    <a class="header__cta" href="{{ route('home') }}#contact">Start Your Project <span aria-hidden="true">↗</span></a>
   </div>
 </header>

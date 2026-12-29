@@ -3,6 +3,7 @@
 namespace App\Providers\Filament;
 
 use App\Filament\Auth\AdminLogoutResponse;
+use Filament\Actions\Action;
 use Filament\Auth\Http\Responses\Contracts\LogoutResponse as LogoutResponseContract;
 use Filament\Http\Middleware\Authenticate;
 use Filament\Http\Middleware\AuthenticateSession;
@@ -14,7 +15,6 @@ use Filament\Panel;
 use Filament\PanelProvider;
 use Filament\Support\Colors\Color;
 use Filament\View\PanelsRenderHook;
-use Filament\Widgets\AccountWidget;
 use Illuminate\Auth\Events\Login;
 use Illuminate\Contracts\View\View;
 use Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse;
@@ -60,10 +60,10 @@ class AdminPanelProvider extends PanelProvider
             ->pages([
                 Dashboard::class,
             ])
-            ->discoverWidgets(in: app_path('Filament/Widgets'), for: 'App\Filament\Widgets')
-            ->widgets([
-                AccountWidget::class,
+            ->userMenuItems([
+                Action::make('logout')->visible(false),
             ])
+            ->discoverWidgets(in: app_path('Filament/Widgets'), for: 'App\Filament\Widgets')
             ->middleware([
                 DisableBladeIconComponents::class,
                 EncryptCookies::class,
@@ -78,7 +78,7 @@ class AdminPanelProvider extends PanelProvider
             ->brandName('Custom Living Admin')
             ->brandLogo(asset('images/logo.png'))
             ->darkModeBrandLogo(asset('images/logo.png'))
-            ->brandLogoHeight('2.5rem')
+            ->brandLogoHeight('5.5rem')
             ->renderHook(
                 PanelsRenderHook::SIDEBAR_FOOTER,
                 fn (): View => view('filament.admin.sidebar-logout'),

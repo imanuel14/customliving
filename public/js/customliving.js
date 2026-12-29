@@ -38,7 +38,6 @@
   const dots   = [...hero.querySelectorAll('[data-hero-dot]')];
   const prev   = hero.querySelector('[data-hero-prev]');
   const next   = hero.querySelector('[data-hero-next]');
-  const toggle = hero.querySelector('[data-hero-toggle]');
   const kurangiGerakan = window.matchMedia('(prefers-reduced-motion: reduce)');
   const JEDA = 5000;
 
@@ -70,21 +69,9 @@
     }
   };
 
-  const perbaruiToggle = () => {
-    toggle.setAttribute('aria-pressed', String(dijeda));
-    toggle.setAttribute('aria-label', dijeda ? 'Play slideshow' : 'Pause slideshow');
-    toggle.firstElementChild.textContent = dijeda ? '▶' : '❚❚';
-  };
-
   prev.addEventListener('click', () => { tampil(i - 1); mulai(); });
   next.addEventListener('click', () => { tampil(i + 1); mulai(); });
   dots.forEach((d, k) => d.addEventListener('click', () => { tampil(k); mulai(); }));
-
-  toggle.addEventListener('click', () => {
-    dijeda = !dijeda;
-    perbaruiToggle();
-    mulai();
-  });
 
   // Jeda sementara saat kursor di atas atau fokus keyboard di dalam hero
   hero.addEventListener('mouseenter', () => { tertahan = true; berhenti(); });
@@ -114,8 +101,24 @@
   hero.addEventListener('pointercancel', () => { awalX = null; });
 
   tampil(0);
-  perbaruiToggle();
   mulai();
+})();
+
+/* ---------------------------------------------------------
+   Notifikasi singkat setelah logout admin
+   --------------------------------------------------------- */
+(() => {
+  const toast = document.querySelector('[data-toast]');
+  if (!toast) return;
+
+  const dismiss = toast.querySelector('[data-toast-dismiss]');
+  const hide = () => toast.remove();
+  const timer = window.setTimeout(hide, 6000);
+
+  dismiss?.addEventListener('click', () => {
+    window.clearTimeout(timer);
+    hide();
+  });
 })();
 
 /* ---------------------------------------------------------

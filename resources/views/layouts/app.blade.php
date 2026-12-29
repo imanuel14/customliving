@@ -22,6 +22,13 @@
 </head>
 
 <body>
+  @if (session('admin_logout_success'))
+    <div class="site-toast" role="status" aria-live="polite" data-toast>
+      <span>{{ session('admin_logout_success') }}</span>
+      <button type="button" data-toast-dismiss aria-label="Tutup notifikasi">×</button>
+    </div>
+  @endif
+
   @yield('content')
   <script src="{{ asset('js/customliving.js') }}" defer></script>
   @vite('resources/js/customliving-motion.js')

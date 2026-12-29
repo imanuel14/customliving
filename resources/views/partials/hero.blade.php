@@ -27,10 +27,6 @@
         @endforeach
       </div>
 
-      <button type="button" class="hero__toggle" data-hero-toggle
-              aria-label="Pause slideshow" aria-pressed="false">
-        <span aria-hidden="true">❚❚</span>
-      </button>
     </div>
   @endif
 </section>

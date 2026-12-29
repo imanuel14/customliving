@@ -3,8 +3,6 @@
 namespace App\Filament\Auth;
 
 use Filament\Auth\Http\Responses\Contracts\LogoutResponse as LogoutResponseContract;
-use Filament\Facades\Filament;
-use Filament\Notifications\Notification;
 use Illuminate\Http\RedirectResponse;
 use Livewire\Features\SupportRedirects\Redirector;
 
@@ -12,14 +10,8 @@ class AdminLogoutResponse implements LogoutResponseContract
 {
     public function toResponse($request): RedirectResponse|Redirector
     {
-        Notification::make()
-            ->title('Berhasil keluar dari dashboard')
-            ->body('Anda telah keluar dari akun admin.')
-            ->success()
-            ->send();
+        session()->flash('admin_logout_success', 'Berhasil keluar dari dashboard.');
 
-        return redirect()->to(
-            Filament::hasLogin() ? Filament::getLoginUrl() : Filament::getUrl(),
-        );
+        return redirect()->to(route('home'));
     }
 }

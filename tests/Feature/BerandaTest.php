@@ -169,6 +169,13 @@ class BerandaTest extends TestCase
         $this->assertStringNotContainsString('kategori=bedroom', $html);
     }
 
+    public function test_header_homepage_tidak_menampilkan_cta_pojok_kanan(): void
+    {
+        $html = $this->get('/')->assertOk()->getContent();
+
+        $this->assertStringNotContainsString('class="header__cta"', $html);
+    }
+
     public function test_chip_aktif_mengikuti_tampilan_yang_dipilih(): void
     {
         $html = $this->get('/')->assertOk()->getContent();
@@ -220,7 +227,7 @@ class BerandaTest extends TestCase
         $this->assertSame(3, substr_count($hero, 'data-hero-dot'));
         $this->assertStringContainsString('data-hero-prev', $hero);
         $this->assertStringContainsString('data-hero-next', $hero);
-        $this->assertStringContainsString('data-hero-toggle', $hero);
+        $this->assertStringNotContainsString('data-hero-toggle', $hero);
     }
 
     public function test_hanya_slide_pertama_yang_prioritas_dan_sisanya_lazy(): void
@@ -240,6 +247,7 @@ class BerandaTest extends TestCase
         $this->assertSame(1, substr_count($hero, 'data-hero-slide'));
         $this->assertStringNotContainsString('data-hero-prev', $hero);
         $this->assertStringNotContainsString('data-hero-dot', $hero);
+        $this->assertStringNotContainsString('data-hero-toggle', $hero);
     }
 
     public function test_tanpa_slide_section_hero_tidak_tampil(): void

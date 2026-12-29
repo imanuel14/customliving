@@ -39,29 +39,24 @@ class HomeController extends Controller
             ->whereKey([104, 105, 103, 102])
             ->get()
             ->keyBy('id');
+        $fallbackProductIds = [104, 105, 103, 102];
 
-        return [
-            [
-                'title' => 'Furniture',
-                'description' => 'Tables, seating, cabinetry, and architectural joinery tailored to proportion.',
-                'image' => $products->get(104)?->gambar_url ?? asset('images/hero/produk1.png'),
-            ],
-            [
-                'title' => 'Lighting',
-                'description' => 'Floor, table, and pendant luminaires in patinated brass, stone, and glass.',
-                'image' => $products->get(105)?->gambar_url ?? asset('images/hero/produk1.png'),
-            ],
-            [
-                'title' => 'Artwork',
-                'description' => 'Sculptures and tactile wall reliefs created for gallery-grade interiors.',
-                'image' => $products->get(103)?->gambar_url ?? asset('images/hero/produk1.png'),
-            ],
-            [
-                'title' => 'Decoration',
-                'description' => 'Decorative vessels, objects, and architectural signage with quiet character.',
-                'image' => $products->get(102)?->gambar_url ?? asset('images/hero/produk1.png'),
-            ],
-        ];
+        return collect(pengaturan('about_cards'))
+            ->values()
+            ->map(function (array $card, int $index) use ($fallbackProductIds, $products): array {
+                $fallbackImage = $products->get($fallbackProductIds[$index] ?? 0)?->gambar_url
+                    ?? asset('images/hero/produk1.png');
+                $imagePath = $card['image'] ?? null;
+
+                return [
+                    'title' => $card['title'] ?? '',
+                    'description' => $card['description'] ?? '',
+                    'image' => is_string($imagePath) && $imagePath !== ''
+                        ? gambar_url($imagePath)
+                        : $fallbackImage,
+                ];
+            })
+            ->all();
     }
 
     public function collection(Request $request): View
